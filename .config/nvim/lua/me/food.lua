@@ -25,6 +25,7 @@
 --- - rename
 --- - copy
 --- - move
+--- - symlink? (maybe support any shell scripts like :Shdo)
 --- * should be able to support single/multiple/nested
 ---
 --- Tree-view Expansion: (useful?)
@@ -33,7 +34,7 @@
 ---
 ---           path/to/a
 --- extmark -> |_ b.rs
----           |_ c.rs
+---            |_ c.rs
 ---
 --- :help vim.uv.fs_scandir()
 --- :help vim.api.nvim_buf_set_extmark() virt_text_pos='inline'

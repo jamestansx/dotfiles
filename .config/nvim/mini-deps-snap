@@ -1,11 +1,11 @@
 return {
   ["blink.cmp"] = "78336bc89ee5365633bcf754d93df01678b5c08f",
-  ["conform.nvim"] = "086a40dc7ed8242c03be9f47fbcee68699cc2395",
-  ["leap.nvim"] = "b960d5038c5c505c52e56a54490f9bbb1f0e6ef6",
-  ["mini-git"] = "a007cc40a4585c4f54787ddcf07295c2689daeb4",
-  ["mini.deps"] = "d2c375398ca88d4fdf553e1c4441a865673d09f7",
-  ["mini.pick"] = "fd7e7efadddcec3f3d7f3b363a99aa44e7286c65",
+  ["conform.nvim"] = "016802de402556da54c36bd7359b441266b01cdd",
+  ["leap.nvim"] = "277e04fad21e3af05a55cc414757b09a704f2a92",
+  ["mini-git"] = "35d9a918721c533490f1ae9268a4f0b7c840e1f4",
+  ["mini.deps"] = "c5b90b04661cc3a099ea81bd4f29fc6949289f99",
+  ["mini.pick"] = "9368112b7cafb61d837bed55fc6f40e55df53fa0",
   undotree = "6fa6b57cda8459e1e4b2ca34df702f55242f4e4d",
   ["vim-dirvish"] = "6be56227a4207c93cd8b607f52f567a1e13dddb1",
-  ["vim-repeat"] = "65846025c15494983dafe5e3b46c8f88ab2e9635",
+  ["vim-repeat"] = "65846025c15494983dafe5e3b46c8f88ab2e9635"
 }
