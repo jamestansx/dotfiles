@@ -15,7 +15,7 @@ input {
         dwt
         drag true
         natural-scroll
-        accel-speed 0.25
+        accel-speed 0.15
         accel-profile "adaptive"
         scroll-method "two-finger"
         click-method "clickfinger"
@@ -93,6 +93,8 @@ output "eDP-1" {
 layout {
     // Set gaps around windows in logical pixels.
     gaps 1
+
+    background-color "#0f0f0f"
 
     // When to center a column when changing focus, options are:
     // - "never", default behavior, focusing an off-screen column will keep at the left
@@ -247,6 +249,10 @@ layout {
     }
 }
 
+overview {
+    backdrop-color "#0f0f0f"
+}
+
 // Add lines like this to spawn processes at startup.
 // Note that running niri as a session supports xdg-desktop-autostart,
 // which may be more convenient to use.
@@ -377,6 +383,8 @@ binds {
     // but you need to manually put each argument in separate "" quotes.
     XF86MonBrightnessUp allow-when-locked=true { spawn "brightnessctl" "--class=backlight" "set" "+10%"; }
     XF86MonBrightnessDown allow-when-locked=true { spawn "brightnessctl" "--class=backlight" "set" "10%-"; }
+
+    XF86TouchpadToggle repeat=false { toggle-touchpad; }
 
     // Open/close the Overview: a zoomed-out view of workspaces and windows.
     // You can also move the mouse into the top-left hot corner,
