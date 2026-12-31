@@ -94,7 +94,7 @@ layout {
     // Set gaps around windows in logical pixels.
     gaps 1
 
-    background-color "#0f0f0f"
+    background-color "#000000"
 
     // When to center a column when changing focus, options are:
     // - "never", default behavior, focusing an off-screen column will keep at the left
@@ -250,7 +250,7 @@ layout {
 }
 
 overview {
-    backdrop-color "#0f0f0f"
+    backdrop-color "#070707"
 }
 
 // Add lines like this to spawn processes at startup.
