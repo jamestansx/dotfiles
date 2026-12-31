@@ -1,8 +1,9 @@
-if status is-login; and test -z "$WAYLAND_DISPLAY" -a "$XDG_VTNR" = 1
-    exec niri-session -l
+status is-interactive || exit
+
+if status is-login
+    if test -z "$WAYLAND_DISPLAY" -a "$XDG_VTNR" = 1
+        exec niri-session -l
+    end
 end
 
-if status is-interactive
-    set -gx GPG_TTY (tty)
-    gpg-connect-agent updatestartuptty /bye &>/dev/null
-end
+set -g fish_key_bindings fish_hybrid_key_bindings

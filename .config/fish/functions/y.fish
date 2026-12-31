@@ -1,14 +1,13 @@
-# A wrapper to cd when exiting yazi
-# NOTE: use `Q` to quit without cd
-function y
-    set -f tmp (mktemp -t "yazi-cwd.XXXXXX")
-    yazi $argv --cwd-file="$tmp"
+function y \
+    --description "Yazi wrapper that change cwd on exit"
+    # NOTE: use `Q` to quit without cd
 
-    if set cwd (command cat -- "$tmp");
-        and [ -n "$cwd" ];
-        and [ "$cwd" != "$PWD" ]
+    set tmp (mktemp -t "yazi-cwd.XXXXXX")
+    command yazi $argv --cwd-file="$tmp"
+
+    if read -z cwd < "$tmp"; and test -d "$cwd"; and [ "$cwd" != "$PWD" ]
         builtin cd -- "$cwd"
     end
 
-    rm -f -- "$tmp"
+    command rm -f -- "$tmp"
 end
